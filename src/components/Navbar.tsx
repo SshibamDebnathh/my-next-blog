@@ -16,6 +16,7 @@ const Navbar = () => {
           <li>
             <Link href="/blog" className="hover:text-gray-300">Blog</Link>
           </li>
+          
         </ul>
       </div>
     </nav>
